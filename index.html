@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Between the Lines — original poetry, reflections, and thoughts.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Between the Lines | Poetry & Reflections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#faf9f6;--surface:#fff;--text:#282723;--muted:#77756f;--border:#e8e5df;--accent:#77705f;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--width:1080px}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:130px}body{background:var(--bg);color:var(--text);font:16px/1.8 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.container{width:min(calc(100% - 40px),var(--width));margin-inline:auto}.eyebrow{font-size:11px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase;color:var(--muted)}.section{padding:78px 0}.section-heading{font:400 clamp(30px,4vw,43px)/1.25 var(--serif)}.text-link{display:inline-block;margin-top:22px;padding-bottom:3px;border-bottom:1px solid var(--accent);font-size:13px}.text-link:hover{color:var(--accent)}
+    .site-header{position:sticky;top:0;z-index:10;background:rgba(250,249,246,.97);border-bottom:1px solid var(--border)}.header-inner{width:min(calc(100% - 30px),var(--width));margin:auto;padding:20px 0 16px;text-align:center}.brand{font:500 clamp(28px,4vw,39px)/1.3 var(--serif);letter-spacing:-1px}.brand-subtitle{margin-top:3px;color:var(--muted);font-size:10px;letter-spacing:3px;text-transform:uppercase}.main-nav,.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;margin-top:18px}.main-nav a{font-size:13px;color:#5e5b55;padding-bottom:4px}.main-nav a[aria-current=page]{border-bottom:1px solid var(--text);color:var(--text)}
+    .page{display:none;min-height:60vh}.page.active{display:block}.hero{min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 0;text-align:center}.hero h1{margin-top:20px;font:400 clamp(42px,7vw,76px)/1.12 var(--serif);letter-spacing:-1.5px}.hero-description{max-width:500px;margin-top:23px;color:var(--muted);font-size:15px}.featured{background:var(--surface);border-block:1px solid var(--border)}.featured-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}.featured-title{margin-top:14px;font:400 clamp(32px,4vw,46px)/1.25 var(--serif)}.featured-description{margin-top:15px;color:var(--muted)}.poem-preview{padding:30px;background:var(--bg);border:1px solid var(--border);font:17px/2 var(--serif);white-space:pre-line}.poem-preview .poem-credit{margin-top:22px;font:600 10px/1.5 var(--sans);letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+    .section-top{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}.section-intro{margin-top:10px;color:var(--muted)}.writing-list{border-top:1px solid var(--border)}.writing-item{display:grid;grid-template-columns:130px 1fr auto;align-items:center;gap:22px;padding:22px 0;border-bottom:1px solid var(--border)}.writing-date{color:var(--muted);font-size:11px;letter-spacing:.4px;text-transform:uppercase}.writing-title{font:400 23px/1.4 var(--serif)}.writing-description{margin-top:4px;color:var(--muted);font-size:13px}.writing-arrow{color:var(--muted);font-size:20px}.writing-item:hover .writing-title{color:var(--accent)}.about-strip{background:#f0eee8}.about-strip-inner{max-width:700px;text-align:center}.about-strip h2{margin-top:16px;font:400 clamp(30px,4vw,42px)/1.3 var(--serif)}.about-strip p{margin-top:18px;color:#66635d}
+    .page-heading{max-width:700px;padding:75px 0 45px;text-align:center}.page-heading h1{margin-top:12px;font:400 clamp(40px,6vw,60px)/1.2 var(--serif)}.page-heading p{max-width:520px;margin:16px auto 0;color:var(--muted)}.collection{max-width:800px;padding-bottom:80px}.collection-card{padding:28px 0;border-top:1px solid var(--border)}.collection-card:last-child{border-bottom:1px solid var(--border)}.category{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}.collection-card h2{margin-top:7px;font:400 29px/1.35 var(--serif)}.collection-card p{margin-top:8px;color:var(--muted)}.reading-view{max-width:720px;padding:65px 0 90px}.reading-back{display:inline-block;margin-bottom:36px;color:var(--muted);font-size:13px}.reading-view h1{margin-top:12px;font:400 clamp(36px,5vw,52px)/1.25 var(--serif)}.reading-content{margin-top:32px;font:18px/2.1 var(--serif);white-space:pre-line}.reading-content p+p{margin-top:22px}
+    .about-content{max-width:700px;padding-bottom:90px}.about-content h2{margin:32px 0 10px;font:400 29px/1.35 var(--serif)}.about-content p{margin-bottom:18px;color:#5e5b55}.contact-content{max-width:600px;padding-bottom:90px}.contact-content label{display:block;margin:20px 0 7px;font-size:13px}.contact-content input,.contact-content textarea{width:100%;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:0;color:var(--text)}.contact-content textarea{min-height:140px;resize:vertical}.button{margin-top:20px;padding:12px 22px;background:var(--text);color:white;border:1px solid var(--text);cursor:pointer;font-size:13px}.button:hover{background:transparent;color:var(--text)}.form-note{margin-top:14px;color:var(--muted);font-size:12px}.site-footer{padding:34px 0;border-top:1px solid var(--border);text-align:center}.footer-brand{font:22px var(--serif)}.footer-note{margin-top:6px;color:var(--muted);font-size:12px}.footer-nav{gap:18px;font-size:12px}.empty-state{padding:25px 0;color:var(--muted)}
+    @media(max-width:700px){body{font-size:15px}.hero{min-height:360px;padding:60px 0}.hero h1{letter-spacing:-.8px}.section{padding:58px 0}.featured-inner{grid-template-columns:1fr;gap:28px}.poem-preview{padding:23px}.section-top{align-items:start;flex-direction:column}.main-nav{gap:17px}.main-nav a{font-size:12px}.writing-item{grid-template-columns:1fr auto;gap:7px 14px;padding:19px 0}.writing-date{grid-column:1/-1}.writing-title{font-size:21px}.writing-arrow{grid-column:2;grid-row:2/span 2}.page-heading{padding:58px 0 35px}.collection{padding-bottom:60px}.collection-card h2{font-size:25px}.reading-view{padding:45px 0 65px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="#home">Between the Lines</a>
+    <p class="brand-subtitle">Poetry · Reflections · Thoughts</p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" data-page="home">Home</a><a href="#poems" data-page="poems">Poems</a><a href="#reflections" data-page="reflections">Reflections</a><a href="#about" data-page="about">About</a><a href="#contact" data-page="contact">Contact</a>
+    </nav>
+  </div></header>
+  <main>
+    <section id="home" class="page active">
+      <div class="hero container"><p class="eyebrow">A space for the written word</p><h1>Some things are<br>felt between the lines.</h1><p class="hero-description">An intimate collection of poems, reflections, and thoughts about life, love, silence, and everything that makes us human.</p><a class="text-link" href="#poems">Explore the poems →</a></div>
+      <section class="section featured"><div class="container featured-inner"><div><p class="eyebrow">Featured writing</p><h2 class="featured-title" id="featured-title">The Things We Never Say</h2><p class="featured-description" id="featured-description"></p><a class="text-link" id="featured-link" href="#">Read →</a></div><article class="poem-preview" id="featured-preview"></article></div></section>
+      <section class="section container"><div class="section-top"><div><p class="eyebrow">From the notebook</p><h2 class="section-heading">Recent writing</h2><p class="section-intro">A few words to pause with, return to, and carry along.</p></div><a class="text-link" href="#poems">View poems →</a></div><div class="writing-list" id="recent-list"></div></section>
+      <section class="section about-strip"><div class="container about-strip-inner"><p class="eyebrow">A note from the author</p><h2>For everything<br>we cannot explain.</h2><p>Between the Lines is a personal space for words that often remain unspoken. A place to write honestly, reflect quietly, and find meaning in ordinary moments.</p><a class="text-link" href="#about">A little about this space →</a></div></section>
+    </section>
+    <section id="poems" class="page"><div class="container"><header class="page-heading"><p class="eyebrow">Collected verses</p><h1>Poems</h1><p>Words for the things we feel, the people we remember, and the moments that stay long after they have passed.</p></header><div class="collection" id="poem-list"></div></div></section>
+    <section id="reflections" class="page"><div class="container"><header class="page-heading"><p class="eyebrow">Notes on being human</p><h1>Reflections</h1><p>Thoughts on ordinary life, quiet discoveries, and the questions that do not always need an answer.</p></header><div class="collection" id="reflection-list"></div></div></section>
+    <section id="about" class="page"><div class="container"><header class="page-heading"><p class="eyebrow">The story behind the words</p><h1>About</h1><p>A little introduction to Between the Lines.</p></header><div class="about-content"><p>Between the Lines is a personal space dedicated to poetry, reflections, and honest thoughts about life.</p><p>Some feelings are difficult to explain. Some experiences leave us with more questions than answers. And sometimes, writing helps us understand what speaking never quite could.</p><p>This website exists for those moments: the quiet observations, the unfinished thoughts, the memories that return unexpectedly, and the emotions that deserve a few lines of their own.</p><h2>Why Between the Lines?</h2><p>Because meaning is not always found in what is explicitly said. Sometimes it lives in the pauses, the details, and the feelings we struggle to name.</p><h2>A note to the reader</h2><p>Read slowly. Stay with the words that resonate with you. Take what you need and leave room for your own interpretation.</p><p>Thank you for being here.</p></div></div></section>
+    <section id="contact" class="page"><div class="container"><header class="page-heading"><p class="eyebrow">Letters are welcome</p><h1>Contact</h1><p>Have a thought to share, a question, or a few words about something you read?</p></header><div class="contact-content"><form id="contact-form"><label for="contact-name">Your name</label><input id="contact-name" name="name" autocomplete="name" required><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" autocomplete="email" required><label for="contact-message">Your message</label><textarea id="contact-message" name="message" required></textarea><button class="button" type="submit">Prepare email →</button><p class="form-note" id="form-note">This form opens your email application; it does not send or store messages on this website.</p></form></div></div></section>
+    <section id="reading" class="page"><article class="reading-view container" id="reading-content"></article></section>
+  </main>
+  <footer class="site-footer"><div class="container"><a class="footer-brand" href="#home">Between the Lines</a><p class="footer-note">A quiet space for words, thoughts, and everything in between.</p><nav class="footer-nav" aria-label="Footer navigation"><a href="#home">Home</a><a href="#poems">Poems</a><a href="#reflections">Reflections</a><a href="#about">About</a><a href="#contact">Contact</a></nav><p class="footer-note">© <span id="year"></span> Between the Lines.</p></div></footer>
+  <script>
+    /* ======================================================
+       ADD NEW WRITING HERE ONLY.
+       Copy one object, change its fields, and save the file.
+       The Poems/Reflections pages and Recent Writing list
+       update automatically. Set featured: true for one item.
+       Use type: "poem" or type: "reflection".
+    ====================================================== */
+    const writings = [
+      {
+        id: "things-we-never-say",
+        type: "poem",
+        title: "The Things We Never Say",
+        date: "2026-10-20",
+        description: "On silence, closeness, and the words we keep.",
+        featured: true,
+        content: `There are words that never find their way\ninto the light,\nthoughts we carry quietly\ninto the middle of the night.\n\nThere are truths behind a passing glance,\nand questions hidden in goodbye;\nthe sentences we almost speak\nthen leave beneath a quiet sky.\n\nAnd somewhere in the things we leave unsaid,\na thousand little truths\nare waiting to be read.`
+      },
+      {
+        id: "quiet-things",
+        type: "reflection",
+        title: "The Quiet Things",
+        date: "2026-10-18",
+        description: "A reflection on finding meaning in ordinary days.",
+        featured: false,
+        content: `We often wait for life to become extraordinary before we allow ourselves to feel grateful. But much of living happens in the ordinary: a familiar voice, a little time to breathe, a meal shared without hurry, a moment of quiet after a difficult day.\n\nPerhaps peace is not always something we find. Sometimes it is something we learn to notice.\n\nThe quiet things are not small because they are easy to miss. They are precious because they are always here, asking us to pay attention.`
+      },
+      {
+        id: "after-the-rain",
+        type: "poem",
+        title: "After the Rain",
+        date: "2026-10-15",
+        description: "On beginnings, patience, and starting again.",
+        featured: false,
+        content: `The clouds move on, the streets grow still,\nthe leaves hold drops of silver light;\nthe world remembers how to breathe\nafter the long and restless night.\n\nNot every ending means we're lost,\nnot every pause means we must stay;\nsometimes the heart grows new again\nin the gentle hush after the rain.`
+      }
+    ];
+
+    const $ = (selector) => document.querySelector(selector);
+    const esc = (value) => String(value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+    const sortedWriting = () => [...writings].sort((a,b) => new Date(b.date) - new Date(a.date));
+    const displayDate = (date) => {
+      if (!date) return "Writing";
+      return new Date(date + "T12:00:00").toLocaleDateString("en", {day:"numeric",month:"short",year:"numeric"});
+    };
+    const writingUrl = (item) => `#read-${item.id}`;
+
+    function renderLists() {
+      const items = sortedWriting();
+      const poems = items.filter(item => item.type === "poem");
+      const reflections = items.filter(item => item.type === "reflection");
+      $("#recent-list").innerHTML = items.slice(0, 5).map(item => `
+        <a class="writing-item" href="${writingUrl(item)}">
+          <span class="writing-date">${esc(item.type)} · ${esc(displayDate(item.date))}</span>
+          <span><span class="writing-title">${esc(item.title)}</span><span class="writing-description">${esc(item.description)}</span></span>
+          <span class="writing-arrow" aria-hidden="true">↗</span>
+        </a>`).join("") || '<p class="empty-state">New writing will appear here soon.</p>';
+      const makeCard = item => `<article class="collection-card"><span class="category">${esc(item.type)} · ${esc(displayDate(item.date))}</span><h2><a href="${writingUrl(item)}">${esc(item.title)} →</a></h2><p>${esc(item.description)}</p><a class="text-link" href="${writingUrl(item)}">Read ${item.type === "poem" ? "poem" : "reflection"} →</a></article>`;
+      $("#poem-list").innerHTML = poems.map(makeCard).join("") || '<p class="empty-state">No poems published yet.</p>';
+      $("#reflection-list").innerHTML = reflections.map(makeCard).join("") || '<p class="empty-state">No reflections published yet.</p>';
+      const featured = items.find(item => item.featured) || items[0];
+      if (featured) {
+        $("#featured-title").textContent = featured.title;
+        $("#featured-description").textContent = featured.description;
+        $("#featured-link").href = writingUrl(featured);
+        $("#featured-link").textContent = `Read ${featured.type === "poem" ? "poem" : "reflection"} →`;
+        $("#featured-preview").textContent = featured.content.split("\n\n")[0];
+        const credit = document.createElement("p"); credit.className = "poem-credit"; credit.textContent = "Between the Lines";
+        $("#featured-preview").appendChild(credit);
+      }
+    }
+
+    function showPage(id) {
+      document.querySelectorAll(".page").forEach(page => page.classList.toggle("active", page.id === id));
+      document.querySelectorAll(".main-nav [data-page]").forEach(link => {
+        if (link.dataset.page === id) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      });
+    }
+    function route() {
+      const hash = decodeURIComponent(location.hash.slice(1) || "home");
+      if (hash.startsWith("read-")) {
+        const item = writings.find(entry => entry.id === hash.slice(5));
+        if (item) {
+          showPage("reading");
+          const article = $("#reading-content");
+          article.innerHTML = `<a class="reading-back" href="#${item.type === "poem" ? "poems" : "reflections"}">← Back to ${item.type === "poem" ? "poems" : "reflections"}</a><p class="eyebrow">${esc(item.type)} · ${esc(displayDate(item.date))}</p><h1>${esc(item.title)}</h1><div class="reading-content"></div>`;
+          article.querySelector(".reading-content").textContent = item.content;
+        } else showPage("home");
+      } else if (["home","poems","reflections","about","contact"].includes(hash)) showPage(hash);
+      else showPage("home");
+      window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+    }
+    renderLists();
+    document.querySelectorAll(".main-nav a[data-page]").forEach(link => link.addEventListener("click", () => {}));
+    window.addEventListener("hashchange", route);
+    $("#year").textContent = new Date().getFullYear();
+    $("#contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const recipient = ""; // Add your email address between the quotes.
+      if (!recipient) { $("#form-note").textContent = "The contact form is not connected yet. Add your email address in the JavaScript before using it."; return; }
+      const name = $("#contact-name").value.trim();
+      const email = $("#contact-email").value.trim();
+      const message = $("#contact-message").value.trim();
+      const subject = encodeURIComponent("Message from Between the Lines");
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+      location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+    });
+    route();
+  </script>
+</body>
+</html>
